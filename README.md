@@ -4,11 +4,11 @@ Sito web dello **Studio Legale Di Cola** — Avv. Monica Di Cola, avvocata civil
 
 ## Versione online
 
-[Apri il sito](https://studiolegaledicola.com/)
+[Apri il sito](https://avvocatomonicadicola.com/)
 
 ## Stato del progetto
 
-Questa è la prima versione del sito. Recapiti, sede, dati professionali e informativa saranno completati prima della pubblicazione definitiva sul dominio studiolegaledicola.com.
+Questa è la prima versione del sito. Recapiti, sede, dati professionali e informativa saranno completati prima della pubblicazione definitiva sul dominio avvocatomonicadicola.com.
 
 ## Struttura
 
