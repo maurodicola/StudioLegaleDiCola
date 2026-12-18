@@ -1,6 +1,6 @@
 # StudioLegaleDiCola.com
 
-Sito web dello **Studio Legale Di Cola** — Avv. Monica Di Cola, avvocata civilista.
+Sito web dello **Studio Legale Di Cola** — Avvocato Monica Di Cola, avvocata civilista.
 
 ## Versione online
 
